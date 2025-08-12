@@ -1,0 +1,24 @@
+body{
+    background : linear-gradient(120deg,#ff6868,#ffb759,#cbff6a,#59ffac,#59fae5,#668efd,#e455f7,#ff47b8,#ee427b);
+    font-family:'Times New Roman', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin:0;
+    padding:0;
+    color:rgb(0, 0, 0);
+
+    border: 5px solid rgb(0, 0, 0);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+h1{
+    text-align:center;
+    padding:20px;
+    background-color:rgba (225,225,225,0,15);
+    margin:0;
+    font-size: 2em;
+}ul{
+    list-style-type:none;
+    padding:0;
+}
+img{
+    border-style:inset;
+}
